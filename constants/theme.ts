@@ -25,17 +25,24 @@ export const Colors = {
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
+  cool: {
+    text: '#E6F0FF',
+    background: '#071029',
+    card: '#0f2340',
+    accent: '#6EE7B7',
+    accent2: '#60A5FA',
+    accentText: '#DFF6FF',
+    glow: '#4FD1C5',
+    tabIconDefault: '#7A8698',
+    tabIconSelected: '#6EE7B7',
+  },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
